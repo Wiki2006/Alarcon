@@ -1,0 +1,23 @@
+{
+  "name": "Alarcón Seguridad",
+  "short_name": "Alarcón",
+  "start_url": "./app/control.php",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a0c",
+  "theme_color": "#e77e01",
+  "description": "Sistema de control de acceso en tiempo real — Alarcón Seguridad",
+  "icons": [
+    {
+      "src": "./assets/img/alarcon_logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/img/alarcon_logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

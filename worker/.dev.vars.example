@@ -1,0 +1,12 @@
+# Copia este archivo como .dev.vars para desarrollo local.
+# NO subas .dev.vars al repositorio.
+
+# Clave para firmar la cookie de sesión (mínimo 32 caracteres aleatorios).
+SESSION_SECRET="cambia-esto-por-una-cadena-larga-y-aleatoria-0000000000"
+
+# Clave usada para firmar los tokens de los códigos QR (debe coincidir con la
+# del sistema PHP anterior si ya hay QR impresos: ALARCON_SECURE_2024).
+SECRET_KEY="ALARCON_SECURE_2024"
+
+# Opcional: webhook para alertas de seguridad.
+# NOTIFY_WEBHOOK_URL="https://hooks.slack.com/services/..."

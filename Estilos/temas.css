@@ -1,0 +1,191 @@
+/* ============================================================
+   ALARCÓN SEGURIDAD — TEMAS
+   ============================================================ */
+
+/* ---------- TEMA CLARO ---------- */
+body.light {
+    --bg-base: #f8fafc;
+    --bg-card: #ffffff;
+    --bg-card-2: #f1f5f9;
+    --border: rgba(0, 0, 0, 0.12);
+    --border-2: rgba(0, 0, 0, 0.22);
+    --text-main: #0f172a;
+    --text-muted: #475569;
+    --silver: #64748b;
+    --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.06);
+    --shadow-lift: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+body.light .modal-content,
+body.light .confirm-card {
+    background: #ffffff;
+    color: var(--text-main);
+    border-color: var(--border-2);
+}
+
+body.light #busq,
+body.light .input,
+body.light .select {
+    background: #ffffff;
+    color: var(--text-main);
+    border-color: var(--border-2);
+}
+
+body.light .header-titles h1 {
+    color: #0f172a;
+    text-shadow: none;
+}
+
+body.light .header-titles .brand-badge {
+    background: #ffffff;
+    border-color: var(--border-2);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+body.light .user-widget {
+    background: #ffffff;
+    border-color: var(--border-2);
+}
+
+body.light .card { background: #ffffff; border-color: var(--border-2); color: var(--text-main); }
+body.light .master-table tbody tr:hover { background: rgba(0, 0, 0, 0.03); }
+body.light .section-head h2 {
+    background: linear-gradient(90deg, #0f172a 15%, #475569 55%, var(--brand));
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+body.light .stat-card .percent {
+    background: rgba(0, 0, 0, 0.05);
+    color: var(--text-main);
+}
+body.light .progress-bar-container {
+    background: rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- SELECTOR DE TEMA ---------- */
+.select-shift {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--border);
+    color: var(--text-main);
+    height: 34px;
+    padding: 0 10px;
+    border-radius: 10px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    cursor: default;
+    outline: none;
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+}
+.select-shift option {
+    background: #0f172a;
+    color: #f2f5f9;
+    padding: 8px;
+}
+body.light .select-shift { background: #ffffff; border-color: var(--border-2); color: var(--text-main); }
+body.light .select-shift option {
+    background: #ffffff;
+    color: #0f172a;
+    padding: 8px;
+}
+.btn-theme {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--border);
+    color: var(--text-main);
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+}
+body.light .btn-theme { background: #ffffff; border-color: var(--border-2); color: var(--text-main); }
+.btn-theme:hover { background: var(--brand-soft); border-color: var(--brand); }
+
+.tema-selector {
+    position: fixed; top: 90px; right: 16px; z-index: 200;
+    background: rgba(10, 12, 18, 0.92);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 10px;
+    backdrop-filter: blur(12px);
+    box-shadow: var(--shadow-card);
+    display: flex; flex-direction: column; gap: 8px;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 800;
+}
+.tema-selector button {
+    width: 100%; text-align: left; padding: 8px 12px; border-radius: 8px;
+    border: 1px solid var(--border); background: rgba(255, 255, 255, 0.03);
+    color: var(--text-muted); cursor: pointer; transition: all 0.25s;
+    font-family: var(--font-body);
+}
+.tema-selector button:hover { background: var(--brand-soft); color: var(--text-main); border-color: var(--brand-3); }
+.tema-selector button.activo { background: var(--brand-line); color: #0a0a0a; border-color: transparent; }
+
+/* ---------- TEMA NOCHE ---------- */
+body.noche {
+    --brand: #ff9f1c;
+    --brand-2: #e85d04;
+    --brand-3: #ffb74d;
+    --brand-deep: #b36b00;
+    --bg-base: #050608;
+    --bg-card: rgba(255, 255, 255, 0.035);
+    --bg-card-2: rgba(255, 255, 255, 0.06);
+    --border: rgba(255, 255, 255, 0.08);
+    --border-2: rgba(255, 255, 255, 0.15);
+    --text-main: #e8eaed;
+    --text-muted: #9aa3b5;
+    --success: #00e676;
+    --danger: #ff5252;
+    --shadow-card: 0 12px 40px rgba(0, 0, 0, 0.45);
+    --shadow-lift: 0 24px 60px rgba(0, 0, 0, 0.55);
+    --brand-glow: rgba(255, 159, 28, 0.25);
+    --brand-soft: rgba(255, 159, 28, 0.1);
+}
+body.noche .ambient-particles .orb-1,
+body.noche .ambient-particles .orb-2,
+body.noche .ambient-particles .orb-3 {
+    background: radial-gradient(circle at 35% 35%, rgba(255, 159, 28, 0.45), rgba(255, 159, 28, 0.02) 70%);
+}
+body.noche .spotlight {
+    background: radial-gradient(circle, rgba(255, 159, 28, 0.07), rgba(255, 159, 28, 0.02) 40%, transparent 70%);
+}
+body.noche .btn-scan-main { background: linear-gradient(135deg, var(--brand-3), var(--brand)); color: #050608; }
+body.noche .btn-scan-main:hover { box-shadow: 0 8px 24px var(--brand-glow); }
+
+/* ---------- TEMA SEGURIDAD ---------- */
+body.seguridad {
+    --brand: #ff4d4d;
+    --brand-2: #c43d3d;
+    --brand-3: #ff6b6b;
+    --brand-deep: #8a2b2b;
+    --bg-base: #0a0505;
+    --bg-card: rgba(255, 255, 255, 0.03);
+    --bg-card-2: rgba(255, 255, 255, 0.05);
+    --border: rgba(255, 255, 255, 0.07);
+    --border-2: rgba(255, 255, 255, 0.13);
+    --text-main: #f5eaea;
+    --text-muted: #b08a8a;
+    --success: #ff4d4d;
+    --danger: #ff4d4d;
+    --shadow-card: 0 12px 40px rgba(0, 0, 0, 0.45);
+    --shadow-lift: 0 24px 60px rgba(0, 0, 0, 0.55);
+    --brand-glow: rgba(255, 77, 77, 0.2);
+    --brand-soft: rgba(255, 77, 77, 0.08);
+}
+body.seguridad .ambient-particles .orb-1,
+body.seguridad .ambient-particles .orb-2,
+body.seguridad .ambient-particles .orb-3 {
+    background: radial-gradient(circle at 35% 35%, rgba(255, 77, 77, 0.45), rgba(255, 77, 77, 0.02) 70%);
+}
+body.seguridad .spotlight {
+    background: radial-gradient(circle, rgba(255, 77, 77, 0.06), rgba(255, 77, 77, 0.02) 40%, transparent 70%);
+}
+body.seguridad .btn-scan-main { background: linear-gradient(135deg, var(--brand-3), var(--brand)); color: #0a0505; }
+body.seguridad .btn-scan-main:hover { box-shadow: 0 8px 24px var(--brand-glow); }

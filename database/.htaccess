@@ -1,0 +1,7 @@
+# Bloquear acceso directo a los scripts de base de datos
+Require all denied
+
+# Permitir el instalador y diagnóstico web
+<Files "instalar_db.php">
+    Require all granted
+</Files>

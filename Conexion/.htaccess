@@ -1,0 +1,2 @@
+# Bloquear acceso directo a la configuración de conexión
+Require all denied

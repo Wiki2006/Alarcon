@@ -1,0 +1,7 @@
+/* Persistencia de encabezado al desplazarse */
+.dash-header,
+.dash-header.is-scrolled {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 3000 !important;
+}

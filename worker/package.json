@@ -1,0 +1,24 @@
+{
+  "name": "alarcon-seguridad-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ALARCÓN SEGURIDAD — Cloudflare Worker + D1",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:migrate:local": "wrangler d1 migrations apply alarcon-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply alarcon-db --remote",
+    "db:import:local": "wrangler d1 execute alarcon-db --local --file=./pg-to-d1.sql",
+    "db:import:remote": "wrangler d1 execute alarcon-db --remote --file=./pg-to-d1.sql",
+    "db:reset:local": "wrangler d1 execute alarcon-db --local --file=./seeds/reset.sql",
+    "export:pg": "node scripts/export-pg.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "wrangler": "^4.42.0"
+  }
+}

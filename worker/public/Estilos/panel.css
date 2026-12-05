@@ -1,0 +1,14 @@
+/* ============================================================
+   ALARCÓN SEGURIDAD — HOJA DE ESTILOS PRINCIPAL
+   Importa todos los módulos CSS por separado para mejor
+   organización y mantenimiento.
+   ============================================================ */
+
+@import url('variables.css?v=39');
+@import url('layout.css?v=39');
+@import url('componentes.css?v=39');
+@import url('modales.css?v=39');
+@import url('temas.css?v=39');
+@import url('analitica.css?v=39');
+@import url('pwa.css?v=39');
+@import url('responsive.css?v=39');

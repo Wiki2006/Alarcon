@@ -1,0 +1,46 @@
+# ============================================================
+# ALARCÓN SEGURIDAD — Cloudflare Worker + D1
+# ============================================================
+# 1) Crea la base D1:
+#      npx wrangler d1 create alarcon-db
+# 2) Copia el database_id que te devuelve y pégalo abajo.
+# 3) Configura los secretos:
+#      npx wrangler secret put SESSION_SECRET
+#      npx wrangler secret put SECRET_KEY
+# 4) Aplica el esquema:
+#      npx wrangler d1 migrations apply alarcon-db --remote
+# ============================================================
+
+name = "alarcon-seguridad"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Cuenta de Cloudflare (opcional en local, necesaria para publicar).
+account_id = "e6a63c0ba85ce5f011792b7999f4ca42"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+# El Worker decide primero las rutas dinámicas y luego sirve los archivos estáticos.
+run_worker_first = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "alarcon-db"
+database_id = "5dfc3165-10df-4077-9ddc-a3ebb2fb2bb7"
+migrations_dir = "migrations"
+
+[observability]
+enabled = true
+
+# Mantenimiento automático diario (revisa si ya pasaron 5 días).
+[triggers]
+crons = ["0 3 * * *"]
+
+[vars]
+ENVIRONMENT = "production"
+# Zona horaria usada para fecha_registro / fecha_actualizacion.
+APP_TIMEZONE = "America/Caracas"
+# d1 (Worker) · para volver a PostgreSQL usa la aplicación PHP original.
+DB_MODE = "d1"

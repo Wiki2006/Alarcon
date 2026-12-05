@@ -1,0 +1,32 @@
+# ============================================================
+# ALARCÓN SEGURIDAD
+# ============================================================
+
+# --- Secretos y configuración local ---
+.env
+.dev.vars
+*.local
+server.key
+server.crt
+
+# --- Binarios grandes / herramientas ---
+zrok2.exe
+*.exe
+
+# --- Datos y respaldos ---
+luis.sql
+exports/*.csv
+worker/pg-to-d1.sql
+*.sql.gz
+
+# --- Node / Wrangler ---
+node_modules/
+worker/node_modules/
+.wrangler/
+worker/.wrangler/
+dist/
+
+# --- Logs y temporales ---
+*.log
+.DS_Store
+Thumbs.db

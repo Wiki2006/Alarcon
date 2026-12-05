@@ -1,0 +1,9 @@
+node_modules/
+.wrangler/
+.dev.vars
+dist/
+seeds/seed.sql
+seeds/*.local.sql
+*.log
+# Volcados de datos generados (contienen datos reales)
+pg-to-d1.sql

@@ -1,0 +1,92 @@
+@import url('fonts-local.css');
+
+/* ============================================================
+   ALARCÓN SEGURIDAD — VARIABLES Y RESET
+   ============================================================ */
+
+:root {
+    /* PALETA CORPORATIVA — extraída del logotipo (negro + naranja #E77E01 + plata #AEADB3) */
+    --brand: #e77e01;
+    --brand-2: #c96a00;
+    --brand-3: #ffa02e;
+    --brand-deep: #7a4200;
+    --silver: #aeadb3;
+    --silver-2: #d7d9df;
+    --brand-glow: rgba(231, 126, 1, 0.2);
+    --brand-soft: rgba(231, 126, 1, 0.08);
+    --brand-line: linear-gradient(135deg, var(--brand-3), var(--brand) 45%, var(--brand-2));
+    --bg-base: #05070a;
+    --bg-card: rgba(255, 255, 255, 0.028);
+    --bg-card-2: rgba(255, 255, 255, 0.05);
+    --border: rgba(255, 255, 255, 0.07);
+    --border-2: rgba(255, 255, 255, 0.14);
+    --success: #00e676;
+    --success-soft: rgba(0, 230, 118, 0.1);
+    --success-glow: rgba(0, 230, 118, 0.2);
+    --danger: #ff5252;
+    --danger-soft: rgba(255, 82, 82, 0.1);
+    --danger-glow: rgba(255, 82, 82, 0.2);
+    --text-main: #f2f5f9;
+    --text-muted: #9aa3b5;
+    --r-sm: 10px;
+    --r-md: 16px;
+    --r-lg: 22px;
+    --r-xl: 28px;
+    --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.35);
+    --shadow-lift: 0 18px 50px rgba(0, 0, 0, 0.5);
+    --font-display: 'Syne', sans-serif;
+    --font-body: 'Manrope', sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+input, select, button, textarea { font-family: inherit; }
+:focus-visible { outline: 2px solid var(--brand-3); outline-offset: 2px; }
+button { -webkit-tap-highlight-color: transparent; }
+::selection { background: rgba(231, 126, 1, 0.35); color: #fff; }
+
+body {
+    font-family: var(--font-body);
+    background:
+        radial-gradient(1100px 500px at 85% -10%, rgba(231, 126, 1, 0.06), transparent 60%),
+        radial-gradient(900px 500px at -10% 110%, rgba(174, 173, 179, 0.035), transparent 60%),
+        var(--bg-base);
+    color: var(--text-main);
+    margin: 0;
+    padding: clamp(14px, 3vh, 28px) clamp(12px, 4vw, 48px);
+    min-height: 100vh;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- SCROLLBAR ---------- */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 10px; }
+::-webkit-scrollbar-thumb {
+    background: var(--brand-line);
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.05);
+}
+::-webkit-scrollbar-thumb:hover { background: linear-gradient(180deg, var(--brand), var(--brand-deep)); }
+
+/* ---------- ANIMACIONES BASE ---------- */
+@keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+@keyframes pulse {
+    0% { opacity: 0.5; box-shadow: 0 0 0 0 var(--success); }
+    50% { opacity: 1; box-shadow: 0 0 12px var(--success); }
+    100% { opacity: 0.5; box-shadow: 0 0 0 0 var(--success); }
+}
+@keyframes slideUpFade { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes slideDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideInRight { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+@keyframes slideOutRight { to { transform: translateX(100%); opacity: 0; } }
+
+/* ---------- ACCESIBILIDAD ---------- */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
